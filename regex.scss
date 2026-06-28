@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+$green: rgb(131, 210, 131);
+$red: rgb(220, 100, 100);
+$gray: #ccc;
+$bg: #f4f4f4;
+$white: white;
+$font: monospace;
+
+body {
+    font-family: $font;
+    background: $bg;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.box {
+    background: $white;
+    padding: 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 500px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+
+    h2 {
+        margin-bottom: 15px;
+        font-size: 16px;
+        border-bottom: 2px solid $bg;
+        padding-bottom: 10px;
+    }
+
+    input {
+        width: 100%;
+        padding: 10px 14px;
+        font-size: 15px;
+        font-family: $font;
+        border: 2px solid $gray;
+        border-radius: 8px;
+        outline: none;
+        transition: border-color 0.2s ease;
+
+        &.valid {
+            border-color: $green;
+        }
+
+        &.invalid {
+            border-color: $red;
+        }
+
+        &:focus {
+            border-color: #888;
+        }
+    }
+
+    p {
+        margin-top: 8px;
+        font-size: 13px;
+
+        &.ok {
+            color: darken($green, 20%);
+        }
+
+        &.err {
+            color: $red;
+        }
+    }
+
+    ul {
+        margin-top: 10px;
+        padding-left: 20px;
+
+        li {
+            padding: 6px 0;
+            font-size: 15px;
+            border-bottom: 1px solid $bg;
+        }
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+
+        input {
+            margin-top: 8px;
+        }
+    }
+
+    button[type="submit"] {
+        margin-top: 15px;
+        padding: 10px;
+        background: $green;
+        border: none;
+        border-radius: 8px;
+        font-family: $font;
+        font-size: 15px;
+        cursor: pointer;
+        transition: opacity 0.2s, transform 0.2s;
+
+        &:disabled {
+            background: $gray;
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        &:not(:disabled):hover {
+            opacity: 0.85;
+            transform: scale(1.02);
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 20px 10px;
+    }
+
+    .box {
+        padding: 15px;
+
+        h2 {
+            font-size: 14px;
+        }
+
+        input {
+            font-size: 13px;
+        }
+    }
+}

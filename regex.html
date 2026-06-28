@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regex Homework</title>
+    <link rel="stylesheet" href="./regex.css">
+
+</head>
+<body>
+
+<!-- 1. მხოლოდ რიცხვები -->
+<div class="box">
+    <h2>1. მხოლოდ რიცხვები</h2>
+    <input type="text" id="numberInput" placeholder="შეიყვანე რიცხვი...">
+    <p id="numberMsg"></p>
+</div>
+
+<!-- 2. Username Validation -->
+<div class="box">
+    <h2>2. Username Validation</h2>
+    <input type="text" id="usernameInput" placeholder="შეიყვანე username...">
+    <p id="usernameMsg"></p>
+</div>
+
+<!-- 3. Email Validation -->
+<div class="box">
+    <h2>3. Email Validation</h2>
+    <input type="email" id="emailInput" placeholder="შეიყვანე email...">
+    <p id="emailMsg"></p>
+</div>
+
+<!-- 4. Password Validation -->
+<div class="box">
+    <h2>4. Password Validation</h2>
+    <input type="password" id="passwordInput" placeholder="შეიყვანე პაროლი...">
+    <p id="passwordMsg"></p>
+</div>
+
+<!-- 5. ტელეფონის ნომერი -->
+<div class="box">
+    <h2>5. ტელეფონის ნომერი</h2>
+    <input type="text" id="phoneInput" placeholder="5XXXXXXXX">
+    <p id="phoneMsg"></p>
+</div>
+
+<!-- 6. Live Search -->
+<div class="box">
+    <h2>6. Live Search</h2>
+    <input type="text" id="searchInput" placeholder="მოძებნე პროდუქტი...">
+    <ul id="productList">
+        <li>Laptop</li>
+        <li>Phone</li>
+        <li>Tablet</li>
+        <li>Monitor</li>
+        <li>Keyboard</li>
+        <li>Mouse</li>
+        <li>Headphones</li>
+        <li>Speaker</li>
+    </ul>
+</div>
+
+<!-- 7. სრული სახელი -->
+<div class="box">
+    <h2>7. სრული სახელი</h2>
+    <input type="text" id="fullNameInput" placeholder="Name Surname">
+    <p id="fullNameMsg"></p>
+</div>
+
+<!-- 8. საბანკო ბარათი -->
+<div class="box">
+    <h2>8. საბანკო ბარათი</h2>
+    <input type="text" id="cardInput" placeholder="1234-5678-9012-3456" maxlength="19">
+    <p id="cardMsg"></p>
+</div>
+
+<!-- 9. აკრძალული სიმბოლოები -->
+<div class="box">
+    <h2>9. აკრძალული სიმბოლოები</h2>
+    <input type="text" id="forbiddenInput" placeholder="@ # $ % & აკრძალულია">
+    <p id="forbiddenMsg"></p>
+</div>
+
+<!-- 10. რეგისტრაციის ფორმა -->
+<div class="box">
+    <h2>10. რეგისტრაციის ფორმა</h2>
+    <form id="registerForm">
+        <input type="text" id="regUsername" placeholder="Username (5-15 სიმბოლო)">
+        <p id="regUsernameMsg"></p>
+        <input type="email" id="regEmail" placeholder="Email">
+        <p id="regEmailMsg"></p>
+        <input type="password" id="regPassword" placeholder="Password">
+        <p id="regPasswordMsg"></p>
+        <button type="submit" id="submitBtn" disabled>რეგისტრაცია</button>
+    </form>
+</div>
+
+<script src="./regex.js"></script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+body {
+  font-family: monospace;
+  background: #f4f4f4;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.box h2 {
+  margin-bottom: 15px;
+  font-size: 16px;
+  border-bottom: 2px solid #f4f4f4;
+  padding-bottom: 10px;
+}
+.box input {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 15px;
+  font-family: monospace;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+.box input.valid {
+  border-color: rgb(131, 210, 131);
+}
+.box input.invalid {
+  border-color: rgb(220, 100, 100);
+}
+.box input:focus {
+  border-color: #888;
+}
+.box p {
+  margin-top: 8px;
+  font-size: 13px;
+}
+.box p.ok {
+  color: rgb(63.6390532544, 175.3609467456, 63.6390532544);
+}
+.box p.err {
+  color: rgb(220, 100, 100);
+}
+.box ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+.box ul li {
+  padding: 6px 0;
+  font-size: 15px;
+  border-bottom: 1px solid #f4f4f4;
+}
+.box form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.box form input {
+  margin-top: 8px;
+}
+.box button[type=submit] {
+  margin-top: 15px;
+  padding: 10px;
+  background: rgb(131, 210, 131);
+  border: none;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 15px;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.box button[type=submit]:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+.box button[type=submit]:not(:disabled):hover {
+  opacity: 0.85;
+  transform: scale(1.02);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 10px;
+  }
+  .box {
+    padding: 15px;
+  }
+  .box h2 {
+    font-size: 14px;
+  }
+  .box input {
+    font-size: 13px;
+  }
+}/*# sourceMappingURL=regex.css.map */
